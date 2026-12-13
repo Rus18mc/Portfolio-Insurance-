@@ -1,0 +1,4 @@
+label,test,n,statistic,p,p_holm,reject_H0,effect,estimate,ci_low,ci_high,shapiro_p,wilcoxon_p
+H1: stop-loss shortfall rises with the stop-loss share,one-sample t-test,100,5.366496180451415,2.6463040638887997e-07,2.6463040638887997e-07,True,slope of E[(F-W)+] per +10 p.p. of stop-loss capital,0.06630803315791707,0.041791194052065696,0.09082487226376845,0.42522429043841387,1.673290813714492e-07
+H2: leverage with stop-loss traders (baseline) minus without,Wilcoxon signed-rank (paired),100,0.0,1.9482799225479546e-18,3.896559845095909e-18,True,Hodges-Lehmann estimate of the paired shift,-0.03936267239354789,-0.04219404172790322,-0.03694302458152669,0.0002919515345902734,
+H3: realised volatility with dealers (baseline) minus without,paired t-test,100,59.87972658791597,7.169986982720005e-80,2.1509960948160016e-79,True,mean paired difference,0.031227824568004728,0.030193037296923464,0.03226261183908599,0.3960896777355364,1.9482799225479546e-18
